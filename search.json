@@ -1,0 +1,114 @@
+[
+  {
+    "objectID": "shinylive.html",
+    "href": "shinylive.html",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "Shinylive is a way to run Shiny applications directly in a web browser without needing a server. Instead of relying on a centralized server to process computations, Shinylive moves the R environment into the user’s browser. This allows the app to function entirely on the client side.\n\n\n\nTraditional Shiny apps rely on a server to run R code and handle user requests. The browser acts as a thin interface that sends inputs to the server and receives outputs. In contrast, Shinylive removes the need for a server. It does this by running the R session inside the browser.\nThis means: - All computations happen locally on the user’s machine - No backend infrastructure is required - The app is distributed as static files\n\n\n\nShinylive offers several benefits:\n\nNo server required: Apps can be hosted as simple static websites (e.g., GitHub Pages)\nCost-efficient: No need to pay for hosting or server infrastructure\nEasy deployment: Apps can be shared via a URL\nScalability: Since computation happens in each user’s browser, there is no server overload\n\n\n\n\nDespite its advantages, Shinylive has some limitations:\n\nNo data privacy: All code and data are sent to the browser, so there are no “secrets”\nPerformance constraints: Initial load time may be slower because resources must download\nLimited package support: Not all R packages are supported\nNot ideal for complex apps: Large or computation-heavy apps may not perform well\n\n\n\n\nA case in which Shinylive practical for is when sharing an interactive tool alongside a research paper. For example, a doctor could provide an app that allows users to explore summarized medical data without exposing sensitive information. Since no private data is involved, Shinylive becomes an efficient and cost-effective solution."
+  },
+  {
+    "objectID": "shinylive.html#prompt-1-what-is-shinylive",
+    "href": "shinylive.html#prompt-1-what-is-shinylive",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "Shinylive is a way to run Shiny applications directly in a web browser without needing a server. Instead of relying on a centralized server to process computations, Shinylive moves the R environment into the user’s browser. This allows the app to function entirely on the client side."
+  },
+  {
+    "objectID": "shinylive.html#prompt-2-how-does-shinylive-differ-from-traditional-shiny-apps",
+    "href": "shinylive.html#prompt-2-how-does-shinylive-differ-from-traditional-shiny-apps",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "Traditional Shiny apps rely on a server to run R code and handle user requests. The browser acts as a thin interface that sends inputs to the server and receives outputs. In contrast, Shinylive removes the need for a server. It does this by running the R session inside the browser.\nThis means: - All computations happen locally on the user’s machine - No backend infrastructure is required - The app is distributed as static files"
+  },
+  {
+    "objectID": "shinylive.html#prompt-3-what-are-the-advantages-of-shinylive",
+    "href": "shinylive.html#prompt-3-what-are-the-advantages-of-shinylive",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "Shinylive offers several benefits:\n\nNo server required: Apps can be hosted as simple static websites (e.g., GitHub Pages)\nCost-efficient: No need to pay for hosting or server infrastructure\nEasy deployment: Apps can be shared via a URL\nScalability: Since computation happens in each user’s browser, there is no server overload"
+  },
+  {
+    "objectID": "shinylive.html#prompt-4-what-are-the-limitations-of-shinylive",
+    "href": "shinylive.html#prompt-4-what-are-the-limitations-of-shinylive",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "Despite its advantages, Shinylive has some limitations:\n\nNo data privacy: All code and data are sent to the browser, so there are no “secrets”\nPerformance constraints: Initial load time may be slower because resources must download\nLimited package support: Not all R packages are supported\nNot ideal for complex apps: Large or computation-heavy apps may not perform well"
+  },
+  {
+    "objectID": "shinylive.html#prompt-5-example-of-shinylive-utilization",
+    "href": "shinylive.html#prompt-5-example-of-shinylive-utilization",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "A case in which Shinylive practical for is when sharing an interactive tool alongside a research paper. For example, a doctor could provide an app that allows users to explore summarized medical data without exposing sensitive information. Since no private data is involved, Shinylive becomes an efficient and cost-effective solution."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hands On Practice Website",
+    "section": "",
+    "text": "I aspire to build a career in entertainment marketing, where I can utilize research marketing methods and insights to support strategic decision-making when creating promotional campaigns.\n\n\n\n\nSocial Media Strategy (using Instagram, LinkedIn)\nEmail Marketing (Mailchimp, Outlook)\nData Analysis (Excel, R)\nData Visualization (ggplot2 through RStudio)\nWeb Development (Quarto, HTML)\n\n\n\n\nPursuing a Bachelor’s Degree in Business Administration - Marketing Management at California State Polytechnic University, Pomona\n\n\n\nThis website showcases my understanding of Module 10. It includes dashboards, Shiny applications essays, and demonstrates website building capability."
+  },
+  {
+    "objectID": "index.html#career-aspiration",
+    "href": "index.html#career-aspiration",
+    "title": "Hands On Practice Website",
+    "section": "",
+    "text": "I aspire to build a career in entertainment marketing, where I can utilize research marketing methods and insights to support strategic decision-making when creating promotional campaigns."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Hands On Practice Website",
+    "section": "",
+    "text": "Social Media Strategy (using Instagram, LinkedIn)\nEmail Marketing (Mailchimp, Outlook)\nData Analysis (Excel, R)\nData Visualization (ggplot2 through RStudio)\nWeb Development (Quarto, HTML)"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Hands On Practice Website",
+    "section": "",
+    "text": "Pursuing a Bachelor’s Degree in Business Administration - Marketing Management at California State Polytechnic University, Pomona"
+  },
+  {
+    "objectID": "index.html#about-this-website",
+    "href": "index.html#about-this-website",
+    "title": "Hands On Practice Website",
+    "section": "",
+    "text": "This website showcases my understanding of Module 10. It includes dashboards, Shiny applications essays, and demonstrates website building capability."
+  },
+  {
+    "objectID": "shiny-apps.html",
+    "href": "shiny-apps.html",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "In R there is an interactive web application structure called a Shiny app that allows users to create build data-based applications without the need for complex web development skills. Since it is web-based it is also accessible on any device. A Shiny app connects user inputs (UI) with reactive outputs (server logic). It allows users to build dashboards and apps to explore data more in depth with the use of dropdowns, sliders, and other desired inputs.\n\n\n\nTwo main components of a Shiny App:\n\nUI (User Interface):\n\nControls layout, inputs (e.g. sliders and text boxes), and outputs (e.g. plots and tables).\nDefines what a user is able to view and interact with.\n\nServer:\n\nManages the logic of the app\nProcesses inputs and computations into outputs\n\n\nThese two components work together to create real-time interactivity.\n\n\n\nShiny apps are useful because they help non-programmers to interact with data in a simpler manner. Furthermore, it makes the analysis process more accessible and visual. A Shiny app can enable real-time updates based on user input. Thus providing relevant data and visualizations. Which helps when a user wants to effectively communicate insights.\n\n\n\nA Shiny app can be used in business analytics to allow managers to adjust filters, for example a region or time period. Since it is real-time, the user will instantly see updated sales charts or KPIs without needing to run code.Thus, making it fairly simple to use and understand."
+  },
+  {
+    "objectID": "shiny-apps.html#prompt-1-what-is-a-shiny-app",
+    "href": "shiny-apps.html#prompt-1-what-is-a-shiny-app",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "In R there is an interactive web application structure called a Shiny app that allows users to create build data-based applications without the need for complex web development skills. Since it is web-based it is also accessible on any device. A Shiny app connects user inputs (UI) with reactive outputs (server logic). It allows users to build dashboards and apps to explore data more in depth with the use of dropdowns, sliders, and other desired inputs."
+  },
+  {
+    "objectID": "shiny-apps.html#prompt-2-what-are-the-main-components-of-a-shiny-app",
+    "href": "shiny-apps.html#prompt-2-what-are-the-main-components-of-a-shiny-app",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Two main components of a Shiny App:\n\nUI (User Interface):\n\nControls layout, inputs (e.g. sliders and text boxes), and outputs (e.g. plots and tables).\nDefines what a user is able to view and interact with.\n\nServer:\n\nManages the logic of the app\nProcesses inputs and computations into outputs\n\n\nThese two components work together to create real-time interactivity."
+  },
+  {
+    "objectID": "shiny-apps.html#prompt-3-what-makes-shiny-apps-useful",
+    "href": "shiny-apps.html#prompt-3-what-makes-shiny-apps-useful",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Shiny apps are useful because they help non-programmers to interact with data in a simpler manner. Furthermore, it makes the analysis process more accessible and visual. A Shiny app can enable real-time updates based on user input. Thus providing relevant data and visualizations. Which helps when a user wants to effectively communicate insights."
+  },
+  {
+    "objectID": "shiny-apps.html#prompt-4-example-of-utilizing-a-shiny-app",
+    "href": "shiny-apps.html#prompt-4-example-of-utilizing-a-shiny-app",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "A Shiny app can be used in business analytics to allow managers to adjust filters, for example a region or time period. Since it is real-time, the user will instantly see updated sales charts or KPIs without needing to run code.Thus, making it fairly simple to use and understand."
+  }
+]
